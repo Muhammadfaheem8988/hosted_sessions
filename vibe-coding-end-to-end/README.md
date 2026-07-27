@@ -19,9 +19,9 @@ vibe-coding-end-to-end/
     └── questions.json    # the real dataset used to build the example app live
 ```
 
-- **`prompts/prompts.md`** — the full prompt library. Start here. It includes a meta-prompt (Prompt 0) that turns *your own* rough app idea into a fully-structured planning prompt, plus the exact 7 prompts used to plan, build, test, and ship the example app live, each with an explanation of when and how to use it.
-- **`slides/`** — the session deck, for anyone who wants the full walkthrough context slide by slide.
-- **`sample-data/questions.json`** — a real 30-question dataset (Machine Learning interview questions across 5 topics) used as the example app's content during the session.
+- **`prompts`/[prompts.md](https://github.com/Muhammadfaheem8988/hosted_sessions/blob/main/vibe-coding-end-to-end/prompts/prompts.md)** — the full prompt library. Start here. It includes a meta-prompt (Prompt 0) that turns *your own* rough app idea into a fully-structured planning prompt, plus the exact 7 prompts used to plan, build, test, and ship the example app live, each with an explanation of when and how to use it.
+- **`slides/`[Vibe_Coding_Antigravity.pptx](https://github.com/Muhammadfaheem8988/hosted_sessions/blob/main/vibe-coding-end-to-end/slides/Vibe_Coding_Antigravity.pptx)** — the session deck, for anyone who wants the full walkthrough context slide by slide.
+- **`sample-data`/[questions.json](https://github.com/Muhammadfaheem8988/hosted_sessions/blob/main/vibe-coding-end-to-end/sample-data/questions.json)** — a real 30-question dataset (Machine Learning interview questions across 5 topics) used as the example app's content during the session.
 
 ---
 
