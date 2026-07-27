@@ -28,6 +28,7 @@ vibe-coding-end-to-end/
 ## The app built during the session: SynapseDeck
 
 **Live: [synapse-deck.vercel.app](https://synapse-deck.vercel.app/)**
+**GitHub Repository:[SynapseDeck](https://github.com/Muhammadfaheem8988/SynapseDeck)**
 
 A flashcard app for building muscle memory on any set of questions or topics — flip a card, mark it "I knew it" or "still learning," filter by topic, track your progress. It was built specifically to be simple: no backend, no accounts, one data file. Swap out `questions.json` for your own content, and it retrains on whatever you want to master — it was never really about ML questions specifically.
 
