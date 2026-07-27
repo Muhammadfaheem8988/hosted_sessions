@@ -1,0 +1,186 @@
+[
+  {
+    "id": "reg-1",
+    "topic": "Regression",
+    "question": "What is the difference between linear regression and logistic regression?",
+    "answer": "Linear regression predicts a continuous numeric value by fitting a straight-line relationship between inputs and output. Logistic regression predicts the probability of a categorical (usually binary) outcome by passing a linear combination of inputs through a sigmoid function."
+  },
+  {
+    "id": "reg-2",
+    "topic": "Regression",
+    "question": "What does the R\u00b2 (R-squared) value tell you?",
+    "answer": "R\u00b2 measures the proportion of variance in the target variable explained by the model, generally ranging from 0 to 1. Higher means the model explains more of the variation, but it doesn't by itself indicate whether the model is unbiased or correctly specified."
+  },
+  {
+    "id": "reg-3",
+    "topic": "Regression",
+    "question": "What is multicollinearity and why is it a problem?",
+    "answer": "Multicollinearity occurs when two or more predictor variables are highly correlated with each other. It makes it hard to isolate each variable's individual effect and can make coefficient estimates unstable and difficult to interpret."
+  },
+  {
+    "id": "reg-4",
+    "topic": "Regression",
+    "question": "What's the difference between L1 (Lasso) and L2 (Ridge) regularization?",
+    "answer": "L1 adds the sum of absolute coefficient values as a penalty, which can shrink some coefficients to exactly zero, effectively performing feature selection. L2 adds the sum of squared coefficients, shrinking them smoothly toward zero but rarely to exactly zero."
+  },
+  {
+    "id": "reg-5",
+    "topic": "Regression",
+    "question": "What assumptions does ordinary least squares (OLS) linear regression make?",
+    "answer": "Linearity between predictors and target, independence of errors, homoscedasticity (constant error variance), approximately normally distributed residuals, and no severe multicollinearity among predictors."
+  },
+  {
+    "id": "reg-6",
+    "topic": "Regression",
+    "question": "How would you handle heteroscedasticity in a regression model?",
+    "answer": "Options include transforming the target variable (e.g. a log transform), using weighted least squares, or using robust standard errors that don't assume constant error variance."
+  },
+
+  {
+    "id": "nn-1",
+    "topic": "Neural Networks",
+    "question": "What is backpropagation?",
+    "answer": "Backpropagation is the algorithm used to train neural networks. It computes the gradient of the loss function with respect to each weight by applying the chain rule backward through the network, then uses those gradients to update the weights."
+  },
+  {
+    "id": "nn-2",
+    "topic": "Neural Networks",
+    "question": "What is the vanishing gradient problem?",
+    "answer": "In deep networks, gradients can shrink exponentially as they're propagated backward through many layers, especially with saturating activations like sigmoid or tanh, causing earlier layers to learn extremely slowly or stop learning."
+  },
+  {
+    "id": "nn-3",
+    "topic": "Neural Networks",
+    "question": "Why do we use activation functions like ReLU instead of just linear layers?",
+    "answer": "Without a nonlinear activation function, stacking multiple linear layers is mathematically equivalent to a single linear layer. Nonlinear activations like ReLU let the network learn complex, non-linear relationships in the data."
+  },
+  {
+    "id": "nn-4",
+    "topic": "Neural Networks",
+    "question": "What is the purpose of dropout?",
+    "answer": "Dropout randomly disables a fraction of neurons during each training step, preventing the network from over-relying on specific neurons. It acts as a regularizer that reduces overfitting."
+  },
+  {
+    "id": "nn-5",
+    "topic": "Neural Networks",
+    "question": "What's the difference between batch, mini-batch, and stochastic gradient descent?",
+    "answer": "Batch gradient descent computes the gradient using the entire dataset per update. Stochastic gradient descent updates using a single example at a time. Mini-batch gradient descent, the most common in practice, updates using a small subset of examples, balancing stability and speed."
+  },
+  {
+    "id": "nn-6",
+    "topic": "Neural Networks",
+    "question": "What does batch normalization do?",
+    "answer": "Batch normalization normalizes a layer's inputs across a mini-batch to zero mean and unit variance, then applies a learnable scale and shift. This stabilizes and speeds up training and reduces sensitivity to initialization."
+  },
+
+  {
+    "id": "nlp-1",
+    "topic": "NLP",
+    "question": "What is tokenization?",
+    "answer": "Tokenization is the process of splitting text into smaller units, such as words, subwords, or characters, that a model can process as discrete input units."
+  },
+  {
+    "id": "nlp-2",
+    "topic": "NLP",
+    "question": "What is the difference between stemming and lemmatization?",
+    "answer": "Stemming crudely chops word endings using fixed rules to reach a root form, which may not be a real word. Lemmatization uses vocabulary and grammar rules to reduce a word to its proper dictionary base form."
+  },
+  {
+    "id": "nlp-3",
+    "topic": "NLP",
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF (Term Frequency-Inverse Document Frequency) scores how important a word is to a document within a collection by combining how often it appears in that document with how rare it is across all documents, downweighting common words like 'the'."
+  },
+  {
+    "id": "nlp-4",
+    "topic": "NLP",
+    "question": "What problem do word embeddings solve that one-hot encoding doesn't?",
+    "answer": "One-hot encoding treats every word as equally different from every other word, with no notion of meaning. Word embeddings map words into a dense vector space where semantically similar words end up close together, capturing meaning and relationships."
+  },
+  {
+    "id": "nlp-5",
+    "topic": "NLP",
+    "question": "What is the attention mechanism in a Transformer, in simple terms?",
+    "answer": "Attention lets a model weigh how much each word in a sequence should focus on every other word when building its representation, allowing it to capture relationships between distant words rather than only nearby ones."
+  },
+  {
+    "id": "nlp-6",
+    "topic": "NLP",
+    "question": "What's the difference between a Transformer encoder and a decoder?",
+    "answer": "An encoder processes an entire input sequence at once to build contextual representations, used for understanding tasks. A decoder generates output tokens one at a time using masked self-attention, so it can only attend to previous tokens, used for generation tasks."
+  },
+
+  {
+    "id": "fe-1",
+    "topic": "Feature Engineering",
+    "question": "What is one-hot encoding and when would you use it?",
+    "answer": "One-hot encoding converts a categorical variable into multiple binary columns, one per category, with a 1 marking the active category. It's used for nominal, unordered categorical features so models don't assume a false numeric ordering."
+  },
+  {
+    "id": "fe-2",
+    "topic": "Feature Engineering",
+    "question": "Why might you scale or normalize numeric features before training a model?",
+    "answer": "Many algorithms, like gradient descent-based models, KNN, or SVMs, are sensitive to the scale of input features. Scaling puts features on a comparable range so no single feature dominates the model purely because of its units or magnitude."
+  },
+  {
+    "id": "fe-3",
+    "topic": "Feature Engineering",
+    "question": "What is feature leakage and why is it dangerous?",
+    "answer": "Feature leakage happens when information that wouldn't be available at prediction time, often derived from the target, accidentally ends up in the training features. This makes the model look artificially accurate during evaluation but fail in real-world use."
+  },
+  {
+    "id": "fe-4",
+    "topic": "Feature Engineering",
+    "question": "How would you handle a categorical feature with hundreds of unique values?",
+    "answer": "Options include target or frequency encoding, grouping rare categories into an 'other' bucket, using embeddings for deep learning models, or hashing tricks. One-hot encoding at that scale would create too many sparse columns."
+  },
+  {
+    "id": "fe-5",
+    "topic": "Feature Engineering",
+    "question": "What is the difference between filter, wrapper, and embedded feature selection methods?",
+    "answer": "Filter methods rank features using statistical tests independent of any model, such as correlation. Wrapper methods evaluate feature subsets by actually training and testing a model, such as recursive feature elimination. Embedded methods select features as part of the model training process itself, such as Lasso's coefficient shrinkage."
+  },
+  {
+    "id": "fe-6",
+    "topic": "Feature Engineering",
+    "question": "Why is it important to fit scalers and encoders only on training data, not the full dataset?",
+    "answer": "Fitting preprocessing steps on the full dataset, including test data, leaks information from the test set into training. This inflates evaluation metrics and gives an overly optimistic estimate of real-world performance."
+  },
+
+  {
+    "id": "eval-1",
+    "topic": "Model Evaluation",
+    "question": "What's the difference between precision and recall?",
+    "answer": "Precision measures how many of the items predicted as positive are actually positive, minimizing false positives. Recall measures how many of the actual positives the model successfully found, minimizing false negatives."
+  },
+  {
+    "id": "eval-2",
+    "topic": "Model Evaluation",
+    "question": "When would you prioritize recall over precision, or vice versa?",
+    "answer": "Prioritize recall when missing a positive case is costly, such as disease screening or fraud detection. Prioritize precision when false alarms are costly, such as a spam filter wrongly flagging real email."
+  },
+  {
+    "id": "eval-3",
+    "topic": "Model Evaluation",
+    "question": "What is a ROC curve and what does AUC represent?",
+    "answer": "A ROC curve plots the true positive rate against the false positive rate at different classification thresholds. AUC, the Area Under the Curve, summarizes that curve into a single number representing how well the model separates classes, with 1.0 being perfect and 0.5 being random."
+  },
+  {
+    "id": "eval-4",
+    "topic": "Model Evaluation",
+    "question": "Why is accuracy a misleading metric for imbalanced datasets?",
+    "answer": "On an imbalanced dataset, a model can achieve high accuracy just by always predicting the majority class, without learning anything useful about the minority class. Metrics like precision, recall, F1, or AUC give a more honest picture."
+  },
+  {
+    "id": "eval-5",
+    "topic": "Model Evaluation",
+    "question": "What is k-fold cross-validation and why use it?",
+    "answer": "K-fold cross-validation splits the data into k parts, trains on k-1 of them and validates on the remaining one, repeating k times so every part is used for validation once. This gives a more reliable estimate of model performance than a single train/test split."
+  },
+  {
+    "id": "eval-6",
+    "topic": "Model Evaluation",
+    "question": "What's the difference between overfitting and underfitting?",
+    "answer": "Overfitting is when a model learns the training data too specifically, including its noise, performing well on training data but poorly on new data. Underfitting is when a model is too simple to capture the underlying pattern, performing poorly on both."
+  }
+]
