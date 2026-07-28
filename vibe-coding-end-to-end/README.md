@@ -22,7 +22,8 @@ vibe-coding-end-to-end/
 - **`prompts`/[prompts.md](https://github.com/Muhammadfaheem8988/hosted_sessions/blob/main/vibe-coding-end-to-end/prompts/prompts.md)** — the full prompt library. Start here. It includes a meta-prompt (Prompt 0) that turns *your own* rough app idea into a fully-structured planning prompt, plus the exact 7 prompts used to plan, build, test, and ship the example app live, each with an explanation of when and how to use it.
 - **`slides/`[Vibe_Coding_Antigravity.pptx](https://github.com/Muhammadfaheem8988/hosted_sessions/blob/main/vibe-coding-end-to-end/slides/Vibe_Coding_Antigravity.pptx)** — the session deck, for anyone who wants the full walkthrough context slide by slide.
 - **`sample-data`/[questions.json](https://github.com/Muhammadfaheem8988/hosted_sessions/blob/main/vibe-coding-end-to-end/sample-data/questions.json)** — a real 30-question dataset (Machine Learning interview questions across 5 topics) used as the example app's content during the session.
-
+- **🎥 Recording of the live build:** [watch on YouTube](https://youtu.be/EaWyW9BSFHc?si=29MHof7AMi-TD4jz)
+> **Read the slides before watching.** The recording starts right at the live-prompting stage — all the planning, mindset, and tool walkthrough happens in the slides first, so the video won't fully make sense without that context.
 ---
 
 ## The app built during the session: SynapseDeck
@@ -47,6 +48,8 @@ It was also built *live*, in one sitting, in front of an audience that was mostl
 - `prompts/prompts.md` has the exact, real prompts used, unedited.
 - `slides/` has the full deck.
 - `sample-data/questions.json` is the actual data used to build the live example.
+-  The [recording](https://youtu.be/EaWyW9BSFHc?si=29MHof7AMi-TD4jz) picks up at the live-prompting stage, right after everything the slides cover.
+
 
 ---
 
